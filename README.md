@@ -1,2 +1,3 @@
 # Lbranchini.github.io
-Grand Club: privacy policy and terms
+
+Public pages of Grand Club: Football Career: privacy policy, terms of use and `app-ads.txt`.
